@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor Ledger — Household Budget for the Marlowe Family</title>
+<meta name="description" content="Harbor Ledger keeps the Marlowe household's money in one place: income, spending, budgets, savings goals and monthly reports for November 2026.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">⚓ Harbor Ledger</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/goals" data-route="goals">Savings goals</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+  <p class="household">The Marlowe household · <span id="month-label">November 2026</span></p>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="foot">
+  <p>Harbor Ledger runs entirely in your browser — your figures never leave this device. Data is saved on this device and can be reset any time from the Dashboard.</p>
+  <p>Built for a household that wants to know, at a glance, where every dollar went.</p>
+</footer>
+</body>
+</html>
